@@ -7,4 +7,4 @@
 
 [SRS version 2.0](https://1drv.ms/w/s!ANrVsaiiWKUEhDs)
 
-[Diseño de datos](https://1drv.ms/w/s!AoD734wcKDPpfPYY9E4J2vo6lmE)
+[Diseño de datos](https://1drv.ms/w/s!AoD734wcKDPpff65wONlouwCJJo)
