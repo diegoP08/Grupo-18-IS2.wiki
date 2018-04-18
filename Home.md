@@ -6,3 +6,5 @@
 [SRS](https://1drv.ms/w/s!Aue6l4P3IJmTa5-1tugSpsem1XE)
 
 [SRS version 2.0](https://1drv.ms/w/s!ANrVsaiiWKUEhDs)
+
+[Diseño de datos](https://1drv.ms/w/s!AoD734wcKDPpfPYY9E4J2vo6lmE)
