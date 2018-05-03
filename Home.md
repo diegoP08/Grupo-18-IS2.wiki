@@ -8,3 +8,5 @@
 [SRS version 2.0](https://1drv.ms/w/s!ANrVsaiiWKUEhDs)
 
 [Diseño de datos](https://1drv.ms/w/s!AoD734wcKDPpfnSTVewboV7CkII)
+
+[PGP](https://1drv.ms/w/s!ANrVsaiiWKUEhD8)
